@@ -57,7 +57,7 @@ Hands-on projects and write-ups will be added as I complete them.
 ## 📈 My Learning Journey
 I’m documenting my progress as I develop my technical knowledge, complete hands-on exercises, and work toward a career in cybersecurity.
 
-# This is the beginning of my journey.
+### This is the beginning of my journey.
 
 ## 🤝 Connect With Me
 GitHub: @devlinalerreemail-star
