@@ -1,13 +1,5 @@
-<p align=“center”>
-<img src=“images/portfolio-banner.png” alt=“Devlin Alerre — Aspiring Cybersecurity Analyst | Future SOC Analyst” width=“100%”>
-</p>
+![Cybersecurity Banner](portfolio-banner.png)
 
-<h1 align=“center”>Hi, I’m Devlin Alerre 👋</h1>
-<h3 align=“center”>Aspiring Cybersecurity Analyst | Future SOC Analyst</h3>
-
-<p align=“center”>
-<strong>LEARN • PRACTICE • SECURE</strong>
-</p>
 
 👨‍💻 About Me
 Welcome to my cybersecurity portfolio!
