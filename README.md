@@ -60,6 +60,6 @@ I’m documenting my progress as I develop my technical knowledge, complete hand
 ### This is the beginning of my journey.
 
 ## 🤝 Connect With Me
-GitHub: @devlinalerreemail-star
-LinkedIn: Add your LinkedIn profile here when ready.
+### GitHub: @devlinalerreemail-star
+### LinkedIn: Add your LinkedIn profile here when ready.
 <p align=“center”><em>Building a safer digital world, one lesson at a time.</em></p>
