@@ -61,5 +61,5 @@ I’m documenting my progress as I develop my technical knowledge, complete hand
 
 ## 🤝 Connect With Me
 ### GitHub: @devlinalerreemail-star
-### LinkedIn: Add your LinkedIn profile here when ready.
+### LinkedIn: 
 <p align=“center”><em>Building a safer digital world, one lesson at a time.</em></p>
