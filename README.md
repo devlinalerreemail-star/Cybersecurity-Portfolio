@@ -62,4 +62,5 @@ I’m documenting my progress as I develop my technical knowledge, complete hand
 ## 🤝 Connect With Me
 ### GitHub: @devlinalerreemail-star
 ### LinkedIn: 
+### Email: devlinalerre.email@gmail.com
 <p align=“center”><em>Building a safer digital world, one lesson at a time.</em></p>
