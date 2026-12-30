@@ -19,11 +19,26 @@ SSH and remote connections
 Security monitoring and incident investigation
 🧰 Tools and Learning Platforms
 <p>
-<img alt=“Linux” src=“https://img.shields.io/badge/Linux-learning-FCC624?logo=linux&logoColor=black”>
-<img alt=“Windows 11” src=“https://img.shields.io/badge/Windows 11-learning-0078D4?logo=windows11&logoColor=white”>
-<img alt=“Cisco Networking Academy” src=“https://img.shields.io/badge/Cisco Networking Academy-learning-1BA0D7?logo=cisco&logoColor=white”>
-<img alt=“OverTheWire” src=“https://img.shields.io/badge/OverTheWire-practice-222222”>
-<img alt=“GitHub” src=“https://img.shields.io/badge/GitHub-portfolio-181717?logo=github&logoColor=white”>
+<a href="https://www.linux.org/">
+  <img
+src="https://img.shields.io/badge/Linux-Learning-FCC624?logo=linux&logoColor=black"alt="Linux">
+</a>
+<a href="https://www.microsoft.com/windows">
+    <img
+src="https://img.shields.io/badge/Windows_11-Learning-0078D4?logo=windows11&logoColor=white"alt="Windows 11">
+  </a>
+<a href="https://www.netcad.com/">
+  <img
+src="https://img.shields.io/badge/Cisco_Networking_Academy-Learning-1BA0D7?logo=cisco&logoColor=white"alt="Cisco Networking Academy">
+</a>
+  <a href="https://overthewire.org/wargames/">
+    <img
+src="https://img.shields.io/badge/OverTheWire-Practice-222222"alt="OverTheWire">
+  </a>
+  <a href="https://github.com/">
+    <img
+src="https://img.shields.io/badge/GitHub-Portfolio-181717?logo=github&logoColor=white"alt="GitHub">
+  </a>
 </p>
 
 These are tools and learning platforms I’m exploring; the badges do not represent professional certifications or mastery.
