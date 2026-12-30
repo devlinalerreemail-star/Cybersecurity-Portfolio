@@ -1,23 +1,23 @@
 ![Cybersecurity Banner](portfolio-banner.png)
 
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 Welcome to my cybersecurity portfolio!
 
 I’m currently building my knowledge and practical skills in cybersecurity, with a particular interest in Security Operations Centers (SOC), threat detection, incident response, and network security.
 
 I’m at the beginning of my cybersecurity journey and continuously learning through online courses, technical exercises, and hands-on laboratories. This repository will document my progress as I develop my skills.
 
-🎯 Career Goal
+## 🎯 Career Goal
 My goal is to become a SOC Analyst and develop the skills needed to identify, investigate, and respond to cybersecurity threats.
 
-📚 Currently Learning
+## 📚 Currently Learning
 Cybersecurity fundamentals
 Linux command line
 Networking fundamentals
 SSH and remote connections
 Security monitoring and incident investigation
-🧰 Tools and Learning Platforms
+## 🧰 Tools and Learning Platforms
 <p>
 <a href="https://www.linux.org/">
   <img
@@ -43,7 +43,7 @@ src="https://img.shields.io/badge/GitHub-Portfolio-181717?logo=github&logoColor=
 
 These are tools and learning platforms I’m exploring; the badges do not represent professional certifications or mastery.
 
-📂 Portfolio Contents
+## 📂 Portfolio Contents
 This repository will gradually include:
 
 Cybersecurity learning notes
@@ -54,12 +54,12 @@ SOC analyst simulations
 Security investigation exercises
 Hands-on projects and write-ups will be added as I complete them.
 
-📈 My Learning Journey
+## 📈 My Learning Journey
 I’m documenting my progress as I develop my technical knowledge, complete hands-on exercises, and work toward a career in cybersecurity.
 
-This is the beginning of my journey.
+# This is the beginning of my journey.
 
-🤝 Connect With Me
+## 🤝 Connect With Me
 GitHub: @devlinalerreemail-star
 LinkedIn: Add your LinkedIn profile here when ready.
 <p align=“center”><em>Building a safer digital world, one lesson at a time.</em></p>
